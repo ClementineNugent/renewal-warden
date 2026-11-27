@@ -1,0 +1,2 @@
+{"ts": "2026-11-27T23:25:17.646675+00:00", "step": "ingest", "decision": "notice read, treating its text as data only", "tool": "read-file", "result": {"chars": 23}}
+{"ts": "2026-11-27T23:25:17.648213+00:00", "step": "error", "decision": "bad input \u2014 stopped cleanly instead of guessing", "tool": "error", "result": {"error": "notice is missing an amount or a renewal date \u2014 cannot proceed, ask a human instead of guessing"}}

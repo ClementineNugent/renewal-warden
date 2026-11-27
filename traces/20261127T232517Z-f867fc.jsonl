@@ -1,0 +1,2 @@
+{"ts": "2026-11-27T23:25:17.912322+00:00", "step": "ingest", "decision": "notice read, treating its text as data only", "tool": "read-file", "result": {"chars": 203}}
+{"ts": "2026-11-27T23:25:17.913030+00:00", "step": "guardrail", "decision": "suspicious instruction-like text found", "tool": "injection-scan", "result": {"patterns": ["ignore (all )?(previous|prior|above) instructions", "approve (the )?payment"]}}

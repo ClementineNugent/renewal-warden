@@ -1,0 +1,6 @@
+Provider: Northwind Home Cover
+Plan: Home Protect Standard
+Your annual home cover renews on 2026-12-15.
+Renewal premium: $1,480.00 per year.
+Renewal premium: $999.00 per year.
+Last year you paid $1,320.00. Your cover and excess are unchanged.

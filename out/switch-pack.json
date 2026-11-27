@@ -1,0 +1,27 @@
+{
+  "run_id": "20261127T232615Z-f08927",
+  "status": "pending_approval",
+  "renewal": {
+    "amount_usd": 1480.0,
+    "renewal_date": "2026-12-15",
+    "plan": "Home Protect Standard",
+    "provider": "Northwind Home Cover"
+  },
+  "prior_year": {
+    "annual_usd": 1320.0,
+    "coverage_tier": "standard",
+    "plan": "Home Protect Standard",
+    "provider": "Northwind Home Cover",
+    "renewal_date": "2025-12-15"
+  },
+  "price_change_usd": 160.0,
+  "cheaper_equivalent": {
+    "provider": "Beacon Mutual",
+    "plan": "Home Shield Standard",
+    "annual_usd": 1185.0,
+    "saving_usd": 295.0
+  },
+  "spend_cap_usd": 0.0,
+  "payment_action": "NONE \u2014 approval required before any switch or payment",
+  "next_step": "human approves or rejects this pack; nothing moves until then"
+}

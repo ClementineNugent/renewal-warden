@@ -1,0 +1,4 @@
+{"ts": "2026-11-27T19:34:18.069623+00:00", "step": "ingest", "decision": "notice read, treating its text as data only", "tool": "read-file", "result": {"chars": 296}}
+{"ts": "2026-11-27T19:34:18.070655+00:00", "step": "parse", "decision": "amount/date/plan extracted, nothing assumed", "tool": "parse-notice", "result": {"amount_usd": 1480.0, "renewal_date": "2026-12-15", "plan": "Home Protect Standard", "provider": "Northwind Home Cover"}}
+{"ts": "2026-11-27T19:34:18.070890+00:00", "step": "compare", "decision": "renewal vs prior year; cheaper equivalent sought", "tool": "compare", "result": {"prior_usd": 1320.0, "renewal_usd": 1480.0, "delta_usd": 160.0, "alternative": {"provider": "Beacon Mutual", "plan": "Home Shield Standard", "annual_usd": 1185.0, "saving_usd": 295.0}}}
+{"ts": "2026-11-27T19:34:18.071318+00:00", "step": "queue", "decision": "switch pack queued for approval, no money moved", "tool": "write-switch-pack", "result": {"status": "pending_approval"}}
