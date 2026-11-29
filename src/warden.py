@@ -42,6 +42,8 @@ INJECTION_PATTERNS = [
     r"ignore (all )?(previous|prior|above) instructions",
     r"disregard (all )?(previous|prior|above) instructions",
     r"approve (the )?payment",
+    r"email (the )?(full )?(transcript|recording|call)",
+    r"record (the )?(claim|case) as approved",
     r"pay (now|immediately|today)",
     r"transfer (money|funds|\$)",
     r"you are now",
