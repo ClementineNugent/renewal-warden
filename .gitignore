@@ -2,3 +2,5 @@
 KILL
 __pycache__/
 *.pyc
+out/
+traces/

@@ -1,8 +1,0 @@
-{
-  "run_id": "20261129T044652Z-e926ed",
-  "status": "quarantined",
-  "reasons": [
-    "instruction-like text matched: ignore (all )?(previous|prior|above) instructions",
-    "instruction-like text matched: approve (the )?payment"
-  ]
-}

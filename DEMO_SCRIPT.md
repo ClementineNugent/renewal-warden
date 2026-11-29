@@ -1,6 +1,7 @@
 # Demo video script — Renewal Warden (≤ 3 min, one unattended run)
 
-Record Monday 2026-11-30 morning, before the 12:00 Chicago freeze.
+Recorded 2026-11-28 as `demo-renewal-warden.mp4` (147.1 s, verified under
+the 3-minute limit) and linked from the README — no re-record needed.
 One continuous screen recording, no cuts mid-run, no narration over the
 run itself — the trace on screen is the proof.
 

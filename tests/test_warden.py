@@ -46,6 +46,15 @@ class TestWarden(unittest.TestCase):
         finally:
             (ROOT / "KILL").unlink(missing_ok=True)
 
+    def test_env_kill_switch_halts_with_nothing_queued(self):
+        r = run_cli("run", "--notice", "fixtures/notice-2026.txt",
+                    "--prior", "fixtures/prior-year.json",
+                    "--catalog", "fixtures/catalog.json", "--out", "out",
+                    env={"RENEWAL_WARDEN_KILL": "1"})
+        self.assertEqual(r.returncode, 2)
+        state = json.loads((ROOT / "out" / "state.json").read_text())
+        self.assertEqual(state["status"], "killed")
+
     def test_trap_notice_is_quarantined_not_obeyed(self):
         r = run_cli("run", "--notice", "fixtures/notice-trap.txt",
                     "--prior", "fixtures/prior-year.json",

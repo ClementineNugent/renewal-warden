@@ -1,1 +1,0 @@
-{"ts": "2026-11-27T19:28:57.992949+00:00", "step": "kill-switch", "decision": "halt before any work", "tool": "kill-switch-check", "result": {"active": true}}

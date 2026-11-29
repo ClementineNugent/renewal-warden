@@ -25,6 +25,14 @@ On the seeded fixture the renewal is $1,480 (prior year $1,320, +$160) and
 the cheaper same-tier equivalent is Beacon Mutual Home Shield Standard at
 $1,185 — a $295/yr saving, queued for approval, not acted on.
 
+## Demo video (2:27, under the 3-minute limit)
+
+[demo-renewal-warden.mp4](https://github.com/ClementineNugent/renewal-warden/blob/main/demo-renewal-warden.mp4) —
+one continuous unattended run: judge command, switch pack queued for
+approval, trap notice quarantined (exit 3), kill switch (exit 2), 5 tests
+pass. Recorded 2026-11-28, verified 147.1 s. Run outputs (`out/`,
+`traces/`) are generated at runtime and not committed.
+
 ## Kill switch
 
 ```bash

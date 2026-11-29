@@ -1,0 +1,3 @@
+# Renewal Warden — standard library only (Python 3.10+).
+# No third-party dependencies: nothing to install.
+# This file exists so packaging / preflight checks find a manifest.
